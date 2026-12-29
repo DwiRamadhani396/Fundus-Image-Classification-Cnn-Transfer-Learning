@@ -31,8 +31,7 @@ The dataset consists of fundus images categorized into four eye condition classe
 
 ```text
 fundus-image-classification/
-├── notebooks/
-│   └── Klasifikasi Penyakit Mata pada Citra Fundus.ipynb
+├── Klasifikasi Penyakit Mata pada Citra Fundus.ipynb
 ├── .gitignore
 └── README.md
 ```
